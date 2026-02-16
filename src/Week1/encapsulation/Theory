@@ -1,0 +1,4 @@
+Encapsulation means wrapping data (variables) and methods (functions) together into a single unit, i.e., a class.
+Data is hidden from outside world and accessed only through controlled methods.
+It helps in data hiding, security, and controlled access.
+In Java, it is achieved using private variables + getter/setter methods.

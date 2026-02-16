@@ -1,0 +1,19 @@
+🔷 1️⃣ Association — Definition (3–4 lines)
+
+Association is a relationship where two classes are connected and interact with each other,
+but both can exist independently. One object uses another object for functionality.
+There is no strong ownership between them. It represents a uses-a relationship.
+
+🔷 2️⃣ Aggregation — Definition (3–4 lines)
+
+Aggregation is a special type of association where one class contains another class,
+ but the contained object can exist independently. It represents weak ownership (HAS-A).
+  The child object’s lifecycle is not dependent on the parent. Objects can be shared and reused.
+
+🔷 3️⃣ Composition — Definition (3–4 lines)
+
+Composition is a strong form of relationship where one class fully owns another class.
+The child object cannot exist without the parent object. It represents strong HAS-A relationship.
+If parent is destroyed, child is also destroyed.
+
+
